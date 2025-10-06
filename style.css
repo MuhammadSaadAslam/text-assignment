@@ -1,0 +1,43 @@
+h1{
+ color: rgb(238, 7, 7);
+ font-size: 100px;
+ text-align: center;
+ font-style: italic;
+ letter-spacing: 0.5rem;
+ word-spacing: 2em;
+   text-shadow: 10px  20px  yellow;
+  text-decoration: underline wavy;
+   font-family: sans-serif;
+   
+}
+body{
+    background-color: black;
+}
+h2{
+  text-decoration: line-through solid white;
+     color: white;
+  font-size: 80px;
+  text-align: center;
+  
+     
+   font-style: italic;
+     text-shadow: 10px 5px 10px blue;
+}
+h4{
+    color: rgb(247, 4, 4);
+  font-size: 100px;
+  text-align: center;
+   font-family: "Nosifer", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0px; 
+}
+h3{
+     color: antiquewhite;
+  font-size: 100px;
+  text-align: center;
+  text-decoration: line-through wavy black;
+  font-style: normal;
+  margin: 0px;
+}
+   
